@@ -1,3 +1,9 @@
+<div align="center">
+  <img src="images/svd/background/background_02.png" alt="icon" width="350">
+  <img src="images/svd/background/background_01.png" alt="icon" width="350">
+  <img src="images/image_compression/dog.jpg" alt="icon" width="300">
+</div>
+
 # Decomposição em Valores Singulares (SVD)
 
 Projeto de Álgebra Linear que explora a Decomposição em Valores Singulares em duas aplicações:
